@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AwaazSaathi - Your Voice, Your Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <main class="app-shell">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">आ</div>
+        <div>
+          <p class="eyebrow">YOUR VOICE. YOUR LANGUAGE.</p>
+          <h1>AwaazSaathi</h1>
+        </div>
+      </div>
+      <span class="prototype-tag">● AI Prototype</span>
+    </header>
+
+    <section class="welcome">
+      <p class="eyebrow">BREAKING DIGITAL BARRIERS THROUGH VOICE AI</p>
+      <h2>Technology should speak <span>your language.</span></h2>
+      <p class="welcome-text">
+        Ask questions, learn something new, or get everyday help.
+        Just speak naturally. AwaazSaathi is here to listen.
+      </p>
+
+      <div class="language-control">
+        <label for="language">Choose your language</label>
+        <select id="language">
+          <option value="English">English</option>
+          <option value="Hindi">हिन्दी (Hindi)</option>
+          <option value="Telugu">తెలుగు (Telugu)</option>
+        </select>
+      </div>
+
+      <div class="voice-area">
+        <button id="micButton" class="mic-button" type="button">
+          <span class="mic-icon">🎙️</span>
+          <span id="micLabel">Tap to speak</span>
+        </button>
+        <p id="voiceHint">Press the microphone and ask me anything.</p>
+      </div>
+
+      <p id="status" class="status" aria-live="polite">
+        Namaste! I'm ready to listen.
+      </p>
+    </section>
+
+    <section class="conversation panel">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">YOUR CONVERSATION</p>
+          <h2>Let's talk</h2>
+        </div>
+        <button id="clearButton" class="text-button" type="button">
+          Clear chat
+        </button>
+      </div>
+
+      <div id="transcriptBox" class="message user-message hidden">
+        <span class="message-label">YOU SAID</span>
+        <p id="heardText"></p>
+      </div>
+
+      <div id="confirmArea" class="confirm-area hidden">
+        <label for="editedMessage">Is this what you said?</label>
+        <textarea id="editedMessage" rows="3"
+          placeholder="Your recognized speech will appear here..."></textarea>
+        <div class="action-row">
+          <button id="repeatButton" class="secondary-button" type="button">
+            Try again
+          </button>
+          <button id="sendButton" class="primary-button" type="button">
+            Confirm and ask
+          </button>
+        </div>
+      </div>
+
+      <div id="answerBox" class="message answer-message hidden">
+        <span class="message-label">AAWAAZSAATHI</span>
+        <p id="answerText"></p>
+        <button id="speakButton" class="speaker-button" type="button">
+          🔊 Listen to answer
+        </button>
+      </div>
+
+      <div id="emptyConversation" class="empty-conversation">
+        <div class="empty-icon">💬</div>
+        <p>Your conversation will appear here.</p>
+        <small>Speak or type a question to get started.</small>
+      </div>
+    </section>
+
+    <section class="categories">
+      <p class="eyebrow">WHAT CAN I HELP YOU WITH?</p>
+      <h2>Explore AwaazSaathi</h2>
+
+      <div class="category-grid">
+        <button class="category-card" data-prompt="Help me find information about agriculture and farming.">
+          <span class="category-icon">🌾</span>
+          <strong>Agriculture</strong>
+          <small>Farming information and guidance</small>
+        </button>
+
+        <button class="category-card" data-prompt="Explain government schemes in simple language and tell me how to find official information.">
+          <span class="category-icon">🏛️</span>
+          <strong>Government Schemes</strong>
+          <small>Understand schemes and services</small>
+        </button>
+
+        <button class="category-card" data-prompt="Help me learn something useful in a simple step-by-step way.">
+          <span class="category-icon">📚</span>
+          <strong>Education</strong>
+          <small>Learning and educational help</small>
+        </button>
+
+        <button class="category-card" data-prompt="Help me with an everyday digital task, step by step.">
+          <span class="category-icon">📱</span>
+          <strong>Digital Help</strong>
+          <small>Everyday technology guidance</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="typing-panel panel">
+      <label for="typedMessage">Prefer typing? Ask your question here.</label>
+      <div class="typing-row">
+        <input id="typedMessage" type="text"
+          placeholder="Type your question...">
+        <button id="typedSendButton" class="primary-button" type="button">
+          Send
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <strong>AwaazSaathi</strong>
+      <p>Breaking digital barriers through voice AI.</p>
+      <small>Built for Bharat · Hackathon Prototype · 2026</small>
+    </footer>
+
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+services:
+  awaazsaathi:
+    build: .
+    container_name: awaazsaathi-vyapar
+    ports:
+      - "8000:8000"
+    volumes:
+      - awaazsaathi_data:/data
+    restart: unless-stopped
+
+volumes:
+  awaazsaathi_data:
